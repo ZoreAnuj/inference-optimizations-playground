@@ -1,0 +1,121 @@
+Input tokens: tensor([128000, 128006,    882, 128007,    271,   3923,    374,    279,   7438,
+           315,   2324,     30, 128009, 128006,  78191, 128007,    271],
+       device='cuda:0')
+[PROMPT TOKEN 1] 'The' -- 0.171sec -- 5.8tps
+[PROMPT TOKEN 2] ' question' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 3] ' of' -- 0.063sec -- 15.9tps
+[PROMPT TOKEN 4] ' the' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 5] ' meaning' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 6] ' of' -- 0.063sec -- 15.9tps
+[PROMPT TOKEN 7] ' life' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 8] ' is' -- 0.061sec -- 16.4tps
+[PROMPT TOKEN 9] ' a' -- 0.061sec -- 16.4tps
+[PROMPT TOKEN 10] ' profound' -- 0.063sec -- 16.0tps
+[PROMPT TOKEN 11] ' and' -- 0.061sec -- 16.5tps
+[PROMPT TOKEN 12] ' complex' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 13] ' question' -- 0.062sec -- 16.0tps
+[PROMPT TOKEN 14] ' that' -- 0.063sec -- 15.8tps
+[PROMPT TOKEN 15] ' has' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 16] ' been' -- 0.061sec -- 16.5tps
+[PROMPT TOKEN 17] ' debated' -- 0.063sec -- 15.9tps
+[PROMPT TOKEN 18] ' and' -- 0.063sec -- 16.0tps
+[PROMPT TOKEN 19] ' explored' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 20] ' by' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 21] ' philosophers' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 22] ',' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 23] ' theolog' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 24] 'ians' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 25] ',' -- 0.063sec -- 15.8tps
+[PROMPT TOKEN 26] ' scientists' -- 0.065sec -- 15.4tps
+[PROMPT TOKEN 27] ',' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 28] ' and' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 29] ' thinkers' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 30] ' across' -- 0.063sec -- 16.0tps
+[PROMPT TOKEN 31] ' cultures' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 32] ' and' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 33] ' throughout' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 34] ' history' -- 0.062sec -- 16.3tps
+[PROMPT TOKEN 35] '.\n\n' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 36] 'There' -- 0.064sec -- 15.6tps
+[PROMPT TOKEN 37] ' is' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 38] ' no' -- 0.063sec -- 15.8tps
+[PROMPT TOKEN 39] ' one' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 40] ' definitive' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 41] ' answer' -- 0.062sec -- 16.0tps
+[PROMPT TOKEN 42] ' to' -- 0.064sec -- 15.7tps
+[PROMPT TOKEN 43] ' this' -- 0.064sec -- 15.7tps
+[PROMPT TOKEN 44] ' question' -- 0.065sec -- 15.4tps
+[PROMPT TOKEN 45] ',' -- 0.064sec -- 15.5tps
+[PROMPT TOKEN 46] ' as' -- 0.063sec -- 15.8tps
+[PROMPT TOKEN 47] ' the' -- 0.063sec -- 15.9tps
+[PROMPT TOKEN 48] ' meaning' -- 0.063sec -- 15.9tps
+[PROMPT TOKEN 49] ' of' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 50] ' life' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 51] ' can' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 52] ' vary' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 53] ' greatly' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 54] ' depending' -- 0.063sec -- 16.0tps
+[PROMPT TOKEN 55] ' on' -- 0.063sec -- 15.9tps
+[PROMPT TOKEN 56] ' individual' -- 0.063sec -- 15.9tps
+[PROMPT TOKEN 57] ' perspectives' -- 0.064sec -- 15.7tps
+[PROMPT TOKEN 58] ',' -- 0.063sec -- 15.8tps
+[PROMPT TOKEN 59] ' cultural' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 60] ' backgrounds' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 61] ',' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 62] ' and' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 63] ' personal' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 64] ' experiences' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 65] '.' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 66] ' However' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 67] ',' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 68] ' here' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 69] ' are' -- 0.063sec -- 15.9tps
+[PROMPT TOKEN 70] ' some' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 71] ' possible' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 72] ' perspectives' -- 0.063sec -- 16.0tps
+[PROMPT TOKEN 73] ':\n\n' -- 0.064sec -- 15.6tps
+[PROMPT TOKEN 74] '1' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 75] '.' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 76] ' **' -- 0.062sec -- 16.3tps
+[PROMPT TOKEN 77] 'Rel' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 78] 'igious' -- 0.061sec -- 16.3tps
+[PROMPT TOKEN 79] ' and' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 80] ' spiritual' -- 0.064sec -- 15.7tps
+[PROMPT TOKEN 81] ' perspectives' -- 0.063sec -- 15.8tps
+[PROMPT TOKEN 82] '**:' -- 0.063sec -- 15.9tps
+[PROMPT TOKEN 83] ' Many' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 84] ' people' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 85] ' find' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 86] ' meaning' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 87] ' in' -- 0.062sec -- 16.0tps
+[PROMPT TOKEN 88] ' life' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 89] ' through' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 90] ' their' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 91] ' faith' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 92] ',' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 93] ' spirituality' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 94] ',' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 95] ' or' -- 0.062sec -- 16.1tps
+[PROMPT TOKEN 96] ' a' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 97] ' higher' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 98] ' power' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 99] '.' -- 0.062sec -- 16.2tps
+[PROMPT TOKEN 100] ' This' -- 0.062sec -- 16.2tps
+TOTAL TOKENS GENERATED 99
+[GENERATION TIME]  6.326324224472046
+[OUTPUT TOKENS PER SECOND]  15.648897604242201
+[END] Generation complete
+[TOKENS] tensor([128000, 128006,    882, 128007,    271,   3923,    374,    279,   7438,
+           315,   2324,     30, 128009, 128006,  78191, 128007,    271,    791,
+          3488,    315,    279,   7438,    315,   2324,    374,    264,  28254,
+           323,   6485,   3488,    430,    706,   1027,  59674,    323,  36131,
+           555,  61787,     11,  90602,   5493,     11,  14248,     11,    323,
+         69122,   4028,  27833,    323,   6957,   3925,    382,   3947,    374,
+           912,    832,  45813,   4320,    311,    420,   3488,     11,    439,
+           279,   7438,    315,   2324,    649,  13592,  19407,  11911,    389,
+          3927,  39555,     11,  13042,  36576,     11,    323,   4443,  11704,
+            13,   4452,     11,   1618,    527,   1063,   3284,  39555,   1473,
+            16,     13,   3146,   6882,  22941,    323,  18330,  39555,  96618,
+          9176,   1274,   1505,   7438,    304,   2324,   1555,    872,  10082,
+            11,  75456,     11,    477,    264,   5190,   2410,     13,   1115],
+       device='cuda:0')
